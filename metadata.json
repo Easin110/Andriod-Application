@@ -1,0 +1,6 @@
+{
+  "name": "Common Job Solution",
+  "description": "চাকরির প্রস্তুতির সেরা সঙ্গী - BCS, Bank, and primary teacher exam preparation with subject-wise MCQ practice, detailed explanations, exam history, and bookmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
